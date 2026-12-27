@@ -65,6 +65,7 @@ Want to understand the calculation? The [lesson](LESSON.md) builds it up step by
 | GAMS 55 | [gams/explore.gms](gams/explore.gms) | six electrolyzer prices as linear programs |
 | Excel | [results/calculator.xlsx](results/calculator.xlsx) | change an input, see the result, no code needed |
 | Excel | [results/dashboard.xlsx](results/dashboard.xlsx) | price dashboard: AVERAGEIFS and COUNTIFS on 8760 rows, four charts |
+| Excel | [results/all_results.xlsx](results/all_results.xlsx) | all result tables in one file |
 | PowerPoint | [docs/slides.pptx](docs/slides.pptx) | seven slides with editable charts and speaker notes |
 | VS Code | [.vscode/tasks.json](.vscode/tasks.json) | **Terminal > Run Task** starts Python, GAMS, MATLAB or the comparison |
 | Jupyter | [notebook.ipynb](notebook.ipynb) | short guided tour |

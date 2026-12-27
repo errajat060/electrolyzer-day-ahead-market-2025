@@ -7,3 +7,4 @@ pytest
 jupyterlab
 ipywidgets
 plotly
+openpyxl

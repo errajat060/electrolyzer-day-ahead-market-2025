@@ -1,6 +1,6 @@
 """Builds docs/index.html: price landscape in 3D (Plotly) and a calculator that solves all 8760 hours in the browser."""
 import json, plotly, plotly.graph_objects as go
-from model import *
+from model import *; from page import export
 d = load(); pr = d.price_eur_mwh
 heat = pr.groupby([pr.index.hour, pr.index.day_of_year]).mean().unstack().round(1)
 days = pd.date_range('2025-01-01', periods=365).strftime('%d %b')
@@ -53,4 +53,4 @@ function draw(){{const c=+$('s1').value,a=+$('s2').value,r=+$('s3').value,s=solv
   {{height:400,margin:{{l:55,r:10,t:10,b:50}},font:{{family:'Arial',size:14}},legend:{{orientation:'h',y:1.12}},xaxis:{{title:{{text:'Full-load hours per year'}}}},yaxis:{{title:{{text:'EUR per kg H₂'}},range:[-1,16]}},hovermode:'x unified'}},{{responsive:true,displaylogo:false}});}}
 ['s1','s2','s3'].forEach(i=>$(i).addEventListener('input',draw));draw();
 </script></body></html>'''
-(HERE/'docs/index.html').write_text(page, encoding='utf-8'); print('docs/index.html', round(len(page)/1e6, 2), 'MB')
+(HERE/'docs/index.html').write_text(page, encoding='utf-8'); export(); print('docs/index.html', round(len(page)/1e6, 2), 'MB')
