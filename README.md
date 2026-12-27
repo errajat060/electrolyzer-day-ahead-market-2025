@@ -46,7 +46,21 @@ Want to understand the calculation? The [lesson](LESSON.md) builds it up step by
 | Lesson | [LESSON.md](LESSON.md) | the idea explained step by step, with code and an exercise |
 | LaTeX | [paper/paper.tex](paper/paper.tex) | paper |
 
-The [tests](tests) check that the programs agree.
+### Same question, same answer
+
+| Result | Python | MATLAB | GAMS | Excel |
+|---|---|---|---|---|
+| Full year, 8760 hours, EUR/kg | 5.84 | 5.84 |  | 5.84 |
+| Two weeks, EUR/kg | 7.0822 | 7.0822 | 7.0822 |  |
+| Two weeks, best electrolyzer, MW | 7.861 | 7.861 | 7.861 |  |
+
+An empty field means that the program was not used for this number. The [tests](tests) compare the programs after every change, and GitHub runs them on Linux, Windows and macOS.
+
+## Knowledge used in this project
+
+**Engineering and economics:** electricity markets, linear programming, numerical methods, time series analysis, investment appraisal, flexible operation.
+
+**Software:** Python, NumPy, SciPy, pandas, Matplotlib, Jupyter, MATLAB, GAMS, Excel, LaTeX, Git and GitHub Actions.
 
 ## Data
 
