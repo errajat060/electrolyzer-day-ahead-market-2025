@@ -2,7 +2,9 @@
 
 **Rajat Kumar**, M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg
 
-[Read the paper (PDF)](paper/paper.pdf) · [Open the notebook](notebook.ipynb) · [Excel calculator](results/calculator.xlsx) · [Setup guide](SETUP.md)
+[![Tests](https://github.com/errajat060/electrolyzer-day-ahead-market-2025/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/electrolyzer-day-ahead-market-2025/actions/workflows/tests.yml)
+
+[Read the paper (PDF)](paper/paper.pdf) · [Open the notebook](notebook.ipynb) · [Excel calculator](results/calculator.xlsx) · [Setup guide](SETUP.md) · [Lesson](LESSON.md)
 
 ![Animation of the main result](figures/animation.gif)
 
@@ -18,6 +20,8 @@ Electricity prices change every hour, and in 2025 they were below zero in 573 ho
 About 6 %: 5.84 instead of 6.24 EUR/kg. Power gets 20 % cheaper, but the plant has to be a third larger, and that eats up most of the gain.
 
 </details>
+
+Want to understand the calculation? The [lesson](LESSON.md) builds it up step by step.
 
 ## Results
 
@@ -39,6 +43,7 @@ About 6 %: 5.84 instead of 6.24 EUR/kg. Power gets 20 % cheaper, but the plant h
 | GAMS 55 | [gams/explore.gms](gams/explore.gms) | six electrolyzer prices as linear programs |
 | Excel | [results/calculator.xlsx](results/calculator.xlsx) | change an input, see the result, no code needed |
 | Jupyter | [notebook.ipynb](notebook.ipynb) | short guided tour |
+| Lesson | [LESSON.md](LESSON.md) | the idea explained step by step, with code and an exercise |
 | LaTeX | [paper/paper.tex](paper/paper.tex) | paper |
 
 The [tests](tests) check that the programs agree.
