@@ -82,7 +82,7 @@ Want to understand the calculation? The [lesson](LESSON.md) builds it up step by
 | Two weeks, EUR/kg | 7.0822 | 7.0822 | 7.0822 |  |
 | Two weeks, best electrolyzer, MW | 7.861 | 7.861 | 7.861 |  |
 
-An empty field means that the program was not used for this number. The [tests](tests) compare the programs after every change, and GitHub runs them on Linux, Windows and macOS.
+An empty field means that the program was not used for this number. The [tests](tests) compare the programs after every change, GitHub runs them on Linux and Windows, and I ran them on a Mac.
 
 ## Knowledge used in this project
 
