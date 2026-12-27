@@ -1,0 +1,77 @@
+\documentclass[conference,a4paper]{IEEEtran}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{newtxtext,newtxmath,microtype,amsmath,booktabs,graphicx,textcomp,xcolor,listings,xurl,adjustbox,cite,placeins}
+\usepackage[hidelinks]{hyperref}\hypersetup{pdftitle={What is a flexible electrolyzer worth on the German electricity market of 2025?},pdfauthor={Rajat Kumar}}\urlstyle{same}
+\lstset{basicstyle=\ttfamily\footnotesize,breaklines=true,columns=fullflexible,keepspaces=true,frame=single,rulecolor=\color{gray!50},commentstyle=\color{gray!80!black},upquote=true}
+\emergencystretch=1.5em
+\title{What is a flexible electrolyzer worth on the German electricity market of 2025?}
+\author{\IEEEauthorblockN{Rajat Kumar}\IEEEauthorblockA{M.Sc. student in Power Engineering\\Brandenburg University of Technology Cottbus-Senftenberg, Germany\\\url{https://github.com/errajat060/electrolyzer-day-ahead-market-2025}\\27 December 2026}}
+\begin{document}\maketitle
+\begin{abstract}A linear program chooses the size and hourly operation of an electrolyzer and a hydrogen tank that supply a constant 100 kg/h at the German day-ahead prices of 2025. Without a tank hydrogen costs 6.24 EUR/kg. With the best tank and a larger electrolyzer it costs 5.84 EUR/kg, 6.4 \% less, because the plant pays 71.8 instead of 89.3 EUR/MWh for power. If the buyer accepts hydrogen at any time, 5750 full-load hours are best and the cost is 5.60 EUR/kg.\end{abstract}
+\begin{IEEEkeywords}electrolyzer, day-ahead market, flexibility, levelized cost of hydrogen, linear programming\end{IEEEkeywords}
+\begingroup\renewcommand\thefootnote{}\footnotetext{Independent working paper, not peer reviewed. The question comes from the public list of thesis topics at BTU Cottbus-Senftenberg. The paper is not a publication of the university, and the chairs named here have not reviewed it.}\endgroup
+
+\section{Introduction}
+Modelling of energy markets is a standing thesis topic at the Chair of Energy Economics of BTU Cottbus-Senftenberg \cite{btuee}. This paper takes one market participant, an electrolyzer, and asks how much its flexibility was worth in 2025. The day-ahead price averaged 89.3 EUR/MWh, was negative in 573 hours and ranged from $-250$ to 583 EUR/MWh \cite{smard}.
+\section{Related Work}
+Glenk and Reichelstein \cite{glenk} analyse the economics of turning renewable power into hydrogen. Ruhnau and Schiele \cite{ruhnau} and Zeyen et al. \cite{zeyen} study how strictly the electricity for green hydrogen must match renewable generation in time. Cammann et al. \cite{cammann} design controls that let alkaline plants follow the day-ahead market safely. Senk et al. \cite{senk} project on-site hydrogen costs for Germany.
+
+From BTU, Antweiler and M\"usgens \cite{antweiler} show that hours with zero prices remain part of a market supplied by renewables and storage, and Bernecker et al. \cite{bernecker} study long scarcity periods. Danila et al. \cite{danila25} show how the time resolution of the power source affects the simulated operation of modular electrolyzer plants.
+\section{Method}
+The electrolyzer power is split into a lower and an upper half of the capacity $C$, $p^1_t, p^2_t \le C/2$, with specific energies of 48.05 and 60.6 kWh/kg. Full load then needs 53.6 kWh/kg, which is 62.2 \% (LHV) \cite{techdata}, and half load is 10.3 \% better, the ratio found in the alkaline plant study of this series. The tank level $s_t$ follows
+\begin{equation} s_t = s_{t-1} + k_1 p^1_t + k_2 p^2_t - D, \qquad 0 \le s_t \le S, \end{equation}
+and the program minimizes
+\begin{equation} \sum_t \pi_t\,(p^1_t + p^2_t) + k_C C + k_S S \end{equation}
+over all 8760 hours at once. The electrolyzer costs 1886 EUR/kW with 4 \% yearly maintenance and 25 years of life; the tank costs 450 EUR/kg with 20 years \cite{techdata}. Interest is 7 \% (assumed). The plant pays no grid fees, taxes or levies in the base case (assumed).
+
+A second, simpler case drops the tank and the constant demand: hydrogen can be sold at any time, only the yearly amount is fixed. Its optimum can be found by sorting the hours by cost, which gives an independent check.
+\section{Results and Discussion}
+\begin{table*}[t]\centering\caption{Sizing results for a constant supply of 100 kg/h}\footnotesize\begin{adjustbox}{max width=\textwidth}\begin{tabular}{lrrrrr}\toprule
+Case, constant 100 kg/h & EUR/kg & electrolyzer, MW & tank, kg & full-load hours & price paid, EUR/MWh \\ \midrule
+No tank & 6.24 & 5.36 & 0 & 8760 & 89.3 \\
+Best tank & 5.84 & 7.40 & 1345 & 6198 & 71.8 \\
+Best tank, electrolyzer 1100 EUR/kW & 4.86 & 10.58 & 2368 & 4268 & 59.2 \\
+Best tank, 20 EUR/MWh extra charge & 6.88 & 7.51 & 1363 & 6071 & 71.5 \\
+\bottomrule\end{tabular}\end{adjustbox}\end{table*}
+
+Table~I shows the four sizing cases.
+
+\subsection{Flexibility saves 0.40 EUR/kg}
+The best plant is 38 \% larger than needed and stores 13 hours of demand. That is enough to skip the evening price peak but far from enough to bridge a week without wind. Fig.~1 shows the pattern in June: production at midday, reduced power in the evening.
+
+\subsection{Cheaper electrolyzers become more flexible}
+At 1100 EUR/kW the plant grows to 10.6 MW, runs 4268 full-load hours and pays 59.2 EUR/MWh. A charge of 20 EUR/MWh on every hour raises the cost by 1.04 EUR/kg and leaves the design almost unchanged.
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{../figures/fig2_week.png}\caption{Price and electrolyzer power in one week of June 2025.}\end{figure}
+
+\subsection{Free sale of hydrogen}
+Without the constant demand, cost is lowest at 5750 full-load hours (Fig.~2). The curve is flat around the optimum. Running all year costs 6.22 EUR/kg.
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{../figures/fig1_offtake.png}\caption{Hydrogen cost against running hours when hydrogen can be sold at any time.}\end{figure}
+
+\subsection{Side effect}
+In the hours the plant uses, onshore wind and PV covered 46 \% of the German load, weighted by its consumption, against 39 \% on average over the year. Following the price therefore also moves demand towards hours with more renewable power. This is an observation about the hours and says nothing about marginal emissions.
+\section{Verification}
+GAMS solves the tank model for two weeks of 2025 (336 hours) and finds 7.082163 EUR/kg and 7.861 MW, the same as Python for these weeks. MATLAB sorts the 8760 hours for the free-sale case and matches Python for all 32 running-hour values within a relative difference of $10^{-8}$. The tests in the repository repeat these comparisons.
+\section{Limitations}
+The plant knows all prices of the year in advance and does not change them; real savings would be smaller. Start-up time, minimum load, ageing through cycling, water, land and compression are not included. Prices of one year say little about the next 25 years. Whether the hydrogen counts as renewable under EU rules is not examined.
+\section{Conclusion}
+Flexibility was worth money in 2025, but the gain is moderate because the electrolyzer itself is expensive. A plant about one third larger than needed with a tank for half a day captures it. Cheaper electrolyzers would shift the optimum clearly towards fewer running hours at lower prices.
+\section*{Code and Data}
+All code, input data and results are in the repository named above under the MIT licence. Software: Python 3 with NumPy, SciPy (HiGHS solver), pandas and Matplotlib; MATLAB R2026b; GAMS 55 with a demo licence. Electricity data: Bundesnetzagentur, SMARD.de, CC BY 4.0.
+\begin{thebibliography}{99}
+\bibitem{btuee} BTU Cottbus-Senftenberg, Chair of Energy Economics (2026). Topics for theses, page dated 12.10.2026. [Online]. Available: \url{https://www.b-tu.de/energiewirtschaft/lehre/abschlussarbeiten}
+\bibitem{smard} Bundesnetzagentur, SMARD.de. Electricity market data 2025, licence CC BY 4.0. Downloaded 27.12.2026. [Online]. Available: \url{https://www.smard.de}
+\bibitem{glenk} G. Glenk and S. Reichelstein, ``Economics of converting renewable power to hydrogen,'' \textit{Nature Energy}, vol. 4, pp. 216--222, 2019, doi: \href{https://doi.org/10.1038/s41560-019-0326-1}{\nolinkurl{10.1038/s41560-019-0326-1}}.
+\bibitem{ruhnau} O. Ruhnau and J. Schiele, ``Flexible green hydrogen: The effect of relaxing simultaneity requirements on project design, economics, and power sector emissions,'' \textit{Energy Policy}, vol. 182, Art. no. 113763, 2023, doi: \href{https://doi.org/10.1016/j.enpol.2023.113763}{\nolinkurl{10.1016/j.enpol.2023.113763}}.
+\bibitem{zeyen} E. Zeyen, I. Riepin, and T. Brown, ``Temporal regulation of renewable supply for electrolytic hydrogen,'' \textit{Environmental Research Letters}, vol. 19, Art. no. 024034, 2024, doi: \href{https://doi.org/10.1088/1748-9326/ad2239}{\nolinkurl{10.1088/1748-9326/ad2239}}.
+\bibitem{cammann} L. Cammann, A. Perera, V. Alstad, and J. Jäschke, ``An Advanced Regulatory Control Structure for the Flexible Operation of Alkaline Water Electrolyzers in the Day-Ahead Electricity Market,'' \textit{Industrial \& Engineering Chemistry Research}, vol. 65, pp. 7635--7649, 2026, doi: \href{https://doi.org/10.1021/acs.iecr.5c04232}{\nolinkurl{10.1021/acs.iecr.5c04232}}.
+\bibitem{senk} M.-K. Senk, H. Jorschick, M. Schmid, M. Apitzsch-Delavault, and M. Schmidt, ``Projected levelized cost of hydrogen for on-site supply technologies in Germany,'' \textit{International Journal of Hydrogen Energy}, vol. 256, Art. no. 156089, 2026, doi: \href{https://doi.org/10.1016/j.ijhydene.2026.156089}{\nolinkurl{10.1016/j.ijhydene.2026.156089}}.
+\bibitem{antweiler} W. Antweiler and F. Muesgens, ``The new merit order: The viability of energy-only electricity markets with only intermittent renewable energy sources and grid-scale storage,'' \textit{Energy Economics}, vol. 145, Art. no. 108439, 2025, doi: \href{https://doi.org/10.1016/j.eneco.2025.108439}{\nolinkurl{10.1016/j.eneco.2025.108439}}.
+\bibitem{bernecker} M. Bernecker, S. Sgarciu, X. Kan, M. Anvari, I. Riepin, and F. Müsgens, ``Adaptive robust optimization for European electricity system planning considering regional Dunkelflaute events,'' \textit{Applied Energy}, vol. 412, Art. no. 127671, 2026, doi: \href{https://doi.org/10.1016/j.apenergy.2026.127671}{\nolinkurl{10.1016/j.apenergy.2026.127671}}.
+\bibitem{danila25} K. Danila, P. Kunz, and L. Röntzsch, ``Dynamic Operation of Low-Temperature Electrolyzer Systems in Modular Large-Scale Chemical Plants,'' \textit{Chemie Ingenieur Technik}, vol. 97, pp. 525--535, 2025, doi: \href{https://doi.org/10.1002/cite.202400140}{\nolinkurl{10.1002/cite.202400140}}.
+\bibitem{techdata} PyPSA technology-data. Compilation of techno-economic assumptions, file costs\_2030.csv; original sources (mainly the Danish Energy Agency) are named per value. Accessed 27.12.2026. [Online]. Available: \url{https://github.com/PyPSA/technology-data}
+\end{thebibliography}
+\clearpage\onecolumn\appendices
+\section{MATLAB Code}
+\lstinputlisting[language=Matlab]{../matlab/model.m}
+\section{GAMS Code}
+\lstinputlisting{../gams/model.gms}
+\end{document}

@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "What is a flexible electrolyzer worth on the German electricity market of 2025?"
+authors:
+  - family-names: Kumar
+    given-names: Rajat
+date-released: 2026-12-27
+license: MIT
+url: "https://github.com/errajat060/electrolyzer-day-ahead-market-2025"
