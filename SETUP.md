@@ -32,7 +32,11 @@ python python/animate.py
 python -m pytest tests
 ```
 
-The last line checks that Python, MATLAB and GAMS agree. For the guided tour type `jupyter lab notebook.ipynb`. In VS Code open the folder and choose the Anaconda interpreter.
+The last line checks that Python, MATLAB and GAMS agree. For the guided tour type `jupyter lab notebook.ipynb`. To see the interactive page open `docs/index.html` in a browser; it needs the internet to load Plotly.
+
+### VS Code
+
+Open the project folder, accept the recommended extensions and choose your Python interpreter. **Terminal > Run Task** then lists five tasks: two for Python, one each for GAMS and MATLAB, and the comparison of all three. The GAMS and MATLAB tasks need these programs on the search path.
 
 ## 4. MATLAB
 

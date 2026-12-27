@@ -1,0 +1,15 @@
+Python 3.14.6, NumPy 2.4.6, SciPy 1.18.0, pandas 3.1.1, Matplotlib 3.11.0, Plotly 6.7.0, run on 27.12.2026
+
+== python/all_tools.py
+largest difference in EUR/kg: MATLAB 3.9e-14 | GAMS 3.7e-07
+
+== python/web_page.py
+docs/index.html 0.17 MB
+
+== python -m pytest -v tests
+tests/test_crosscheck.py::test_matlab PASSED                             [ 20%]
+tests/test_crosscheck.py::test_gams PASSED                               [ 40%]
+tests/test_crosscheck.py::test_data PASSED                               [ 60%]
+tests/test_explore.py::test_capex PASSED                                 [ 80%]
+tests/test_explore.py::test_full_year PASSED                             [100%]
+============================== 5 passed in 8.12s ===============================

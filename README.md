@@ -11,6 +11,9 @@
 [![MATLAB](https://img.shields.io/badge/MATLAB-e16737)](matlab)
 [![GAMS](https://img.shields.io/badge/GAMS-1f4e79)](gams)
 [![Excel](https://img.shields.io/badge/Excel-217346)](results/calculator.xlsx)
+[![PowerPoint](https://img.shields.io/badge/PowerPoint-B7472A)](docs/slides.pptx)
+[![Plotly](https://img.shields.io/badge/Plotly-3F4F75?logo=plotly&logoColor=white)](python/web_page.py)
+[![VS Code](https://img.shields.io/badge/VS_Code-0078d4)](https://vscode.dev/github/errajat060/electrolyzer-day-ahead-market-2025)
 [![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)](notebook.ipynb)
 
 **Run it in your browser and move the sliders:**
@@ -19,9 +22,9 @@
 
 Binder needs no account; the first start can take a few minutes. Colab needs a Google account.
 
-[Read the paper (PDF)](paper/paper.pdf) · [Open the notebook](notebook.ipynb) · [Excel calculator](results/calculator.xlsx) · [Setup guide](SETUP.md) · [Lesson](LESSON.md) · [Slides on all five studies](https://github.com/errajat060/electrolyzer-day-ahead-market-2025/raw/main/docs/overview.pptx)
+[Read the paper (PDF)](paper/paper.pdf) · [Open the notebook](notebook.ipynb) · [Excel calculator](results/calculator.xlsx) · [Excel dashboard](results/dashboard.xlsx) · [Slides](https://github.com/errajat060/electrolyzer-day-ahead-market-2025/raw/main/docs/slides.pptx) · [Setup guide](SETUP.md) · [Lesson](LESSON.md) · [Slides on all five studies](https://github.com/errajat060/electrolyzer-day-ahead-market-2025/raw/main/docs/overview.pptx)
 
-![Animation of the main result](figures/animation.gif)
+![Python, MATLAB and GAMS results drawn together](figures/all_tools.gif)
 
 ## New to the topic? Start here
 
@@ -46,18 +49,27 @@ Want to understand the calculation? The [lesson](LESSON.md) builds it up step by
 
 ![Main result](figures/fig1_offtake.png)
 
+![Animation of one week of operation](figures/animation.gif)
+
 ## One question, several programs
 
 | Program | File | Job |
 |---|---|---|
 | Python (NumPy, SciPy, pandas) | [python/model.py](python/model.py) | main model |
 | Python (Matplotlib) | [python/run_all.py](python/run_all.py), [python/animate.py](python/animate.py) | figures and animation |
+| Python (pandas, Matplotlib) | [python/all_tools.py](python/all_tools.py) | one animated graphic from the results of Python, MATLAB and GAMS |
+| Python (Plotly) and JavaScript | [python/web_page.py](python/web_page.py), [docs/index.html](docs/index.html) | interactive page: prices in 3D and a calculator for all 8760 hours |
 | MATLAB R2026b | [matlab/model.m](matlab/model.m) | independent calculation |
 | MATLAB R2026b | [matlab/explore.m](matlab/explore.m) | the whole model in MATLAB, solved with my own LP solver [lp_ipm.m](matlab/lp_ipm.m), full year in a few seconds |
 | GAMS 55 | [gams/model.gms](gams/model.gms) | optimization |
 | GAMS 55 | [gams/explore.gms](gams/explore.gms) | six electrolyzer prices as linear programs |
 | Excel | [results/calculator.xlsx](results/calculator.xlsx) | change an input, see the result, no code needed |
+| Excel | [results/dashboard.xlsx](results/dashboard.xlsx) | price dashboard: AVERAGEIFS and COUNTIFS on 8760 rows, four charts |
+| PowerPoint | [docs/slides.pptx](docs/slides.pptx) | seven slides with editable charts and speaker notes |
+| VS Code | [.vscode/tasks.json](.vscode/tasks.json) | **Terminal > Run Task** starts Python, GAMS, MATLAB or the comparison |
 | Jupyter | [notebook.ipynb](notebook.ipynb) | short guided tour |
+| Input files | [data/README.md](data/README.md) | every input value with its source |
+| Run logs | [logs](logs) | what Python, GAMS and MATLAB printed in the last run |
 | Lesson | [LESSON.md](LESSON.md) | the idea explained step by step, with code and an exercise |
 | LaTeX | [paper/paper.tex](paper/paper.tex) | paper |
 
@@ -75,7 +87,7 @@ An empty field means that the program was not used for this number. The [tests](
 
 **Engineering and economics:** electricity markets, linear programming, numerical methods, time series analysis, investment appraisal, flexible operation.
 
-**Software:** Python, NumPy, SciPy, pandas, Matplotlib, Jupyter, MATLAB, GAMS, Excel, LaTeX, Git and GitHub Actions.
+**Software:** Python, NumPy, SciPy, pandas, Matplotlib, Plotly, Jupyter, MATLAB, GAMS, Excel, PowerPoint, VS Code, LaTeX, Git and GitHub Actions.
 
 ## Data
 
@@ -87,6 +99,8 @@ The CSV and JSON files in `results/` were produced by the programs in this repos
 pip install -r requirements.txt
 python python/run_all.py
 python python/animate.py
+python python/all_tools.py
+python python/web_page.py
 python -m pytest tests
 ```
 
