@@ -43,7 +43,7 @@ At 1100 EUR/kW the plant grows to 10.6 MW, runs 4268 full-load hours and pays 59
 \begin{figure}[t]\centering\includegraphics[width=\columnwidth]{../figures/fig2_week.png}\caption{Price and electrolyzer power in one week of June 2025.}\end{figure}
 
 \subsection{Free sale of hydrogen}
-Without the constant demand, cost is lowest at 5750 full-load hours (Fig.~2). The curve is flat around the optimum. Running all year costs 6.22 EUR/kg.
+Without the constant demand, cost is lowest at 5750 full-load hours (Fig.~2). The curve is flat around the optimum. Running 8750 hours, almost the whole year, costs 6.22 EUR/kg.
 \begin{figure}[t]\centering\includegraphics[width=\columnwidth]{../figures/fig1_offtake.png}\caption{Hydrogen cost against running hours when hydrogen can be sold at any time.}\end{figure}
 
 \subsection{Side effect}
@@ -57,7 +57,7 @@ GAMS solves the tank model for two weeks of 2025 (336 hours) and finds 7.082163 
 \section{Limitations}
 The plant knows all prices of the year in advance and does not change them; real savings would be smaller. Start-up time, minimum load, ageing through cycling, water, land and compression are not included. Prices of one year say little about the next 25 years. Whether the hydrogen counts as renewable under EU rules is not examined.
 \section{Conclusion}
-Flexibility was worth money in 2025, but the gain is moderate because the electrolyzer itself is expensive. A plant about one third larger than needed with a tank for half a day captures it. Cheaper electrolyzers would shift the optimum clearly towards fewer running hours at lower prices.
+Flexibility was worth money in 2025, but the gain is moderate because the electrolyzer itself is expensive. A plant nearly 1.4 times the needed size with a tank for half a day captures it. Cheaper electrolyzers would shift the optimum clearly towards fewer running hours at lower prices.
 \section*{Code and Data}
 All code, input data and results are in the repository named above under the MIT licence. Software: Python 3 with NumPy, SciPy (HiGHS solver), pandas and Matplotlib; MATLAB R2026b; GAMS 55 with a demo licence. Electricity data: Bundesnetzagentur, SMARD.de, CC BY 4.0.
 \begin{thebibliography}{99}
