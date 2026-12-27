@@ -4,6 +4,7 @@
 
 [![Tests](https://github.com/errajat060/electrolyzer-day-ahead-market-2025/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/electrolyzer-day-ahead-market-2025/actions/workflows/tests.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
+[![Animated page](https://img.shields.io/badge/open-animated%20page-d9730d)](https://errajat060.github.io/electrolyzer-day-ahead-market-2025/)
 [![Cite this work](https://img.shields.io/badge/cite-CITATION.cff-blue)](CITATION.cff)
 [![Paper](https://img.shields.io/badge/paper-PDF-b31b1b)](paper/paper.pdf)
 
@@ -29,6 +30,8 @@ Binder needs no account; the first start can take a few minutes. Colab needs a G
 ## New to the topic? Start here
 
 Electricity prices change every hour, and in 2025 they were below zero in 573 hours. An electrolyzer with a tank can make hydrogen when power is cheap and rest when it is expensive. This study finds the best size of both for the real prices of 2025.
+
+**[Open the animated page](https://errajat060.github.io/electrolyzer-day-ahead-market-2025/)**: charts, sliders and a 3D view in the browser, no installation.
 
 **Guess first:** How much cheaper does the hydrogen get when the plant may follow the prices?
 
@@ -58,7 +61,7 @@ Want to understand the calculation? The [lesson](LESSON.md) builds it up step by
 | Python (NumPy, SciPy, pandas) | [python/model.py](python/model.py) | main model |
 | Python (Matplotlib) | [python/run_all.py](python/run_all.py), [python/animate.py](python/animate.py) | figures and animation |
 | Python (pandas, Matplotlib) | [python/all_tools.py](python/all_tools.py) | one animated graphic from the results of Python, MATLAB and GAMS |
-| Python (Plotly) and JavaScript | [python/web_page.py](python/web_page.py), [docs/index.html](docs/index.html) | interactive page: prices in 3D and a calculator for all 8760 hours |
+| Python (Plotly) and JavaScript | [python/web_page.py](python/web_page.py), [open the page](https://errajat060.github.io/electrolyzer-day-ahead-market-2025/) | interactive page: prices in 3D and a calculator for all 8760 hours |
 | MATLAB R2026b | [matlab/model.m](matlab/model.m) | independent calculation |
 | MATLAB R2026b | [matlab/explore.m](matlab/explore.m) | the whole model in MATLAB, solved with my own LP solver [lp_ipm.m](matlab/lp_ipm.m), full year in a few seconds |
 | GAMS 55 | [gams/model.gms](gams/model.gms) | optimization |
