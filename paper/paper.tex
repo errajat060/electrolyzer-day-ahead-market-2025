@@ -1,7 +1,7 @@
 \documentclass[conference,a4paper]{IEEEtran}
 \usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{newtxtext,newtxmath,microtype,amsmath,booktabs,graphicx,textcomp,xcolor,listings,xurl,adjustbox,cite,placeins}
 \usepackage[hidelinks]{hyperref}\hypersetup{pdftitle={What is a flexible electrolyzer worth on the German electricity market of 2025?},pdfauthor={Rajat Kumar}}\urlstyle{same}
-\lstset{basicstyle=\ttfamily\footnotesize,breaklines=true,columns=fullflexible,keepspaces=true,frame=single,rulecolor=\color{gray!50},commentstyle=\color{gray!80!black},upquote=true}
+\lstset{basicstyle=\ttfamily\footnotesize,breaklines=true,columns=fullflexible,keepspaces=true,frame=single,rulecolor=\color{gray!50},commentstyle=\color{gray!80!black},upquote=true,showstringspaces=false}
 \emergencystretch=1.5em
 \title{What is a flexible electrolyzer worth on the German electricity market of 2025?}
 \author{\IEEEauthorblockN{Rajat Kumar}\IEEEauthorblockA{M.Sc. student in Power Engineering\\Brandenburg University of Technology Cottbus-Senftenberg, Germany\\\url{https://github.com/errajat060/electrolyzer-day-ahead-market-2025}\\27 December 2026}}
@@ -48,8 +48,12 @@ Without the constant demand, cost is lowest at 5750 full-load hours (Fig.~2). Th
 
 \subsection{Side effect}
 In the hours the plant uses, onshore wind and PV covered 46 \% of the German load, weighted by its consumption, against 39 \% on average over the year. Following the price therefore also moves demand towards hours with more renewable power. This is an observation about the hours and says nothing about marginal emissions.
+
+\subsection{Electrolyzer price}
+For two weeks of 2025 the electrolyzer price was changed from 600 to 2300 EUR/kW. The best plant shrinks from 19.6 to 7.3 MW and the tank from 7.2 to 3.0 t, while the cost rises from 5.03 to 7.53 EUR/kg. Investment cost decides how flexible a plant should be. The two weeks are one in January and one in June, so the values differ from the full-year result.
+
 \section{Verification}
-GAMS solves the tank model for two weeks of 2025 (336 hours) and finds 7.082163 EUR/kg and 7.861 MW, the same as Python for these weeks. MATLAB sorts the 8760 hours for the free-sale case and matches Python for all 32 running-hour values within a relative difference of $10^{-8}$. The tests in the repository repeat these comparisons.
+GAMS solves the tank model for two weeks of 2025 (336 hours) and finds 7.082163 EUR/kg and 7.861 MW, the same as Python for these weeks. MATLAB sorts the 8760 hours for the free-sale case and matches Python for all 32 running-hour values within a relative difference of $10^{-8}$. The same program was written in MATLAB and solved with a purpose-written primal-dual interior point method after Mehrotra \cite{mehrotra}, without an optimization toolbox. It matches GAMS for all six electrolyzer prices, and for the full year of 8760 hours it finds the same cost as HiGHS, 5.838 EUR/kg. The tests in the repository repeat these comparisons.
 \section{Limitations}
 The plant knows all prices of the year in advance and does not change them; real savings would be smaller. Start-up time, minimum load, ageing through cycling, water, land and compression are not included. Prices of one year say little about the next 25 years. Whether the hydrogen counts as renewable under EU rules is not examined.
 \section{Conclusion}
@@ -68,10 +72,19 @@ All code, input data and results are in the repository named above under the MIT
 \bibitem{bernecker} M. Bernecker, S. Sgarciu, X. Kan, M. Anvari, I. Riepin, and F. Müsgens, ``Adaptive robust optimization for European electricity system planning considering regional Dunkelflaute events,'' \textit{Applied Energy}, vol. 412, Art. no. 127671, 2026, doi: \href{https://doi.org/10.1016/j.apenergy.2026.127671}{\nolinkurl{10.1016/j.apenergy.2026.127671}}.
 \bibitem{danila25} K. Danila, P. Kunz, and L. Röntzsch, ``Dynamic Operation of Low-Temperature Electrolyzer Systems in Modular Large-Scale Chemical Plants,'' \textit{Chemie Ingenieur Technik}, vol. 97, pp. 525--535, 2025, doi: \href{https://doi.org/10.1002/cite.202400140}{\nolinkurl{10.1002/cite.202400140}}.
 \bibitem{techdata} PyPSA technology-data. Compilation of techno-economic assumptions, file costs\_2030.csv; original sources (mainly the Danish Energy Agency) are named per value. Accessed 27.12.2026. [Online]. Available: \url{https://github.com/PyPSA/technology-data}
+\bibitem{mehrotra} S. Mehrotra, ``On the Implementation of a Primal-Dual Interior Point Method,'' \textit{SIAM Journal on Optimization}, vol. 2, pp. 575--601, 1992, doi: \href{https://doi.org/10.1137/0802028}{\nolinkurl{10.1137/0802028}}.
 \end{thebibliography}
 \clearpage\onecolumn\appendices
 \section{MATLAB Code}
+\subsection{Main model}
 \lstinputlisting[language=Matlab]{../matlab/model.m}
+\subsection{Further study}
+\lstinputlisting[language=Matlab]{../matlab/explore.m}
+\subsection{Linear programming solver}
+\lstinputlisting[language=Matlab]{../matlab/lp_ipm.m}
 \section{GAMS Code}
+\subsection{Main model}
 \lstinputlisting{../gams/model.gms}
+\subsection{Further study}
+\lstinputlisting{../gams/explore.gms}
 \end{document}
