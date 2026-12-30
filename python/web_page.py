@@ -35,7 +35,7 @@ h1{{font-size:clamp(28px,4.5vw,44px);line-height:1.15;margin:0 0 12px;color:#1f5
 <div class="calc"><div><label>Electrolyzer price <output id="o1"></output><input id="s1" type="range" min="600" max="2400" step="1" value="1886"></label><label>Extra charge on power <output id="o2"></output><input id="s2" type="range" min="0" max="60" step="1" value="0"></label><label>Interest rate <output id="o3"></output><input id="s3" type="range" min="2" max="12" step="0.5" value="7"></label><p id="ans" aria-live="polite"></p></div><div id="cost"></div></div>
 <h2>One question, many programs</h2><p>Python, MATLAB and GAMS solve the same model and agree to better than 0.0001 EUR/kg. Each card opens the file.</p><div class="cards">{cards}</div>
 <h2>Good to know</h2><p>The model knows all prices in advance, so a real plant would save less. Grid fees, taxes, start-up time and ageing are not included. This is an independent working paper. It is not peer reviewed and not a publication of the university.</p>
-<p><a href="{REPO}paper/paper.pdf">Paper</a> · <a href="https://github.com/errajat060/electrolyzer-day-ahead-market-2025">Code</a> · <a href="{REPO}README.md">Sources and thanks</a></p>
+<p><a href="{REPO}paper/paper.pdf">Paper</a> · <a href="https://github.com/errajat060/electrolyzer-day-ahead-market-2025">Code</a> · <a href="{REPO}README.md">Sources and thanks</a> · <a href="https://github.com/errajat060/energy-modelling-projects">Portfolio</a> · <a href="https://www.linkedin.com/in/rajat-k-914028201/">LinkedIn</a> · <a href="https://www.researchgate.net/profile/Rajat-Kumar-88">ResearchGate</a></p>
 <small>Prices: Bundesnetzagentur, SMARD.de, CC BY 4.0. Code and text: MIT licence.</small>
 </main><script>
 const price={json.dumps(pr.round(2).tolist(), separators=(',', ':'))}, Q={par};
@@ -52,5 +52,10 @@ function draw(){{const c=+$('s1').value,a=+$('s2').value,r=+$('s3').value,s=solv
   Plotly.react('cost',[{{x:s.H,y:s.T,name:'Total cost',mode:'lines',line:{{color:'#1f5fa8',width:3}}}},{{x:s.H,y:s.E,name:'Electricity only',mode:'lines',line:{{color:'#d9730d',width:3}}}},{{x:[s.H[m]],y:[s.T[m]],name:'Best point',mode:'markers',marker:{{color:'#1f5fa8',size:13}}}}],
   {{height:400,margin:{{l:55,r:10,t:10,b:50}},font:{{family:'Arial',size:14}},legend:{{orientation:'h',y:1.12}},xaxis:{{title:{{text:'Full-load hours per year'}}}},yaxis:{{title:{{text:'EUR per kg H₂'}},range:[-1,16]}},hovermode:'x unified'}},{{responsive:true,displaylogo:false}});}}
 ['s1','s2','s3'].forEach(i=>$(i).addEventListener('input',draw));draw();
+const narrow=matchMedia('(max-width:760px)');
+function fitLand(){{ // phones: no colour bar and a camera further away, so the whole year stays visible
+  const m=narrow.matches,k=m?Math.max(1.3,570/$('land').clientWidth):1,h=m?320:560; $('land').style.height=h+'px';
+  Plotly.update('land',{{showscale:!m}},{{height:h,'font.size':m?11:13,'scene.zaxis.nticks':m?5:0,'scene.camera.eye':{{x:1.45*k,y:-1.75*k,z:k}}}});}}
+if(narrow.matches)fitLand(); narrow.addEventListener('change',fitLand);
 </script></body></html>'''
 (HERE/'docs/index.html').write_text(page, encoding='utf-8'); export(); print('docs/index.html', round(len(page)/1e6, 2), 'MB')
