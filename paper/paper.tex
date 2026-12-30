@@ -8,10 +8,10 @@
 \begin{document}\maketitle
 \begin{abstract}A linear program chooses the size and hourly operation of an electrolyzer and a hydrogen tank that supply a constant 100 kg/h at the German day-ahead prices of 2025. Without a tank hydrogen costs 6.24 EUR/kg. With the best tank and a larger electrolyzer it costs 5.84 EUR/kg, 6.4 \% less, because the plant pays 71.8 instead of 89.3 EUR/MWh for power. If the buyer accepts hydrogen at any time, 5750 full-load hours are best and the cost is 5.60 EUR/kg.\end{abstract}
 \begin{IEEEkeywords}electrolyzer, day-ahead market, flexibility, levelized cost of hydrogen, linear programming\end{IEEEkeywords}
-\begingroup\renewcommand\thefootnote{}\footnotetext{Independent working paper, not peer reviewed. The question comes from the public list of thesis topics at BTU Cottbus-Senftenberg. The paper is not a publication of the university, and the chairs named here have not reviewed it. AI tools helped with code and text.}\endgroup
+\begingroup\renewcommand\thefootnote{}\footnotetext{Independent working paper, not peer reviewed. The question comes from the public list of topics at BTU Cottbus-Senftenberg. The paper is not a publication of the university, and the chairs named here have not reviewed it. AI tools helped with code and text.}\endgroup
 
 \section{Introduction}
-Modelling of energy markets is a standing thesis topic at the Chair of Energy Economics of BTU Cottbus-Senftenberg \cite{btuee}. This paper takes one market participant, an electrolyzer, and asks how much its flexibility was worth in 2025. The day-ahead price averaged 89.3 EUR/MWh, was negative in 573 hours and ranged from $-250$ to 583 EUR/MWh \cite{smard}.
+Modelling of energy markets is a standing topic at the Chair of Energy Economics of BTU Cottbus-Senftenberg \cite{btuee}. This paper takes one market participant, an electrolyzer, and asks how much its flexibility was worth in 2025. The day-ahead price averaged 89.3 EUR/MWh, was negative in 573 hours and ranged from $-250$ to 583 EUR/MWh \cite{smard}.
 \section{Related Work}
 Glenk and Reichelstein \cite{glenk} analyse the economics of turning renewable power into hydrogen. Ruhnau and Schiele \cite{ruhnau} and Zeyen et al. \cite{zeyen} study how strictly the electricity for green hydrogen must match renewable generation in time. Cammann et al. \cite{cammann} design controls that let alkaline plants follow the day-ahead market safely. Senk et al. \cite{senk} project on-site hydrogen costs for Germany.
 
@@ -61,7 +61,7 @@ Flexibility was worth money in 2025, but the gain is moderate because the electr
 \section*{Code and Data}
 All code, input data and results are in the repository named above under the MIT licence. Software: Python 3 with NumPy, SciPy (HiGHS solver), pandas and Matplotlib; MATLAB R2026b; GAMS 55 with a demo licence. Electricity data: Bundesnetzagentur, SMARD.de, CC BY 4.0.
 \begin{thebibliography}{99}
-\bibitem{btuee} BTU Cottbus-Senftenberg, Chair of Energy Economics (2026). Topics for theses, page dated 12.10.2026. [Online]. Available: \url{https://www.b-tu.de/energiewirtschaft/lehre/abschlussarbeiten}
+\bibitem{btuee} BTU Cottbus-Senftenberg, Chair of Energy Economics (2026). List of topics, page dated 12.10.2026. [Online]. Available: \url{https://www.b-tu.de/energiewirtschaft/lehre/abschlussarbeiten}
 \bibitem{smard} Bundesnetzagentur, SMARD.de. Electricity market data 2025, licence CC BY 4.0. Downloaded 27.12.2026. [Online]. Available: \url{https://www.smard.de}
 \bibitem{glenk} G. Glenk and S. Reichelstein, ``Economics of converting renewable power to hydrogen,'' \textit{Nature Energy}, vol. 4, pp. 216--222, 2019, doi: \href{https://doi.org/10.1038/s41560-019-0326-1}{\nolinkurl{10.1038/s41560-019-0326-1}}.
 \bibitem{ruhnau} O. Ruhnau and J. Schiele, ``Flexible green hydrogen: The effect of relaxing simultaneity requirements on project design, economics, and power sector emissions,'' \textit{Energy Policy}, vol. 182, Art. no. 113763, 2023, doi: \href{https://doi.org/10.1016/j.enpol.2023.113763}{\nolinkurl{10.1016/j.enpol.2023.113763}}.
