@@ -7,7 +7,6 @@
 [![Tests](https://github.com/errajat060/electrolyzer-day-ahead-market-2025/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/electrolyzer-day-ahead-market-2025/actions/workflows/tests.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 [![Animated page](https://img.shields.io/badge/open-animated%20page-d9730d)](https://errajat060.github.io/electrolyzer-day-ahead-market-2025/)
-[![Cite this work](https://img.shields.io/badge/cite-CITATION.cff-blue)](CITATION.cff)
 [![Paper](https://img.shields.io/badge/paper-PDF-b31b1b)](paper/paper.pdf)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--8115--8099-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8115-8099)
 [![Portfolio](https://img.shields.io/badge/portfolio-12%20projects-1f5fa8)](https://github.com/errajat060/energy-modelling-projects)
@@ -126,23 +125,7 @@ It is based on the public thesis topics of the Chair of Energy Economics at BTU 
 
 ## Thanks to the authors this work relies on
 
-### BTU Cottbus-Senftenberg
-
-- W. Antweiler and F. Muesgens, "The new merit order: The viability of energy-only electricity markets with only intermittent renewable energy sources and grid-scale storage," *Energy Economics*, vol. 145, Art. no. 108439, 2025, doi: 10.1016/j.eneco.2025.108439. https://doi.org/10.1016/j.eneco.2025.108439
-- M. Bernecker, S. Sgarciu, X. Kan, M. Anvari, I. Riepin, and F. Müsgens, "Adaptive robust optimization for European electricity system planning considering regional Dunkelflaute events," *Applied Energy*, vol. 412, Art. no. 127671, 2026, doi: 10.1016/j.apenergy.2026.127671. https://doi.org/10.1016/j.apenergy.2026.127671
-- K. Danila, P. Kunz, and L. Röntzsch, "Dynamic Operation of Low‐Temperature Electrolyzer Systems in Modular Large‐Scale Chemical Plants," *Chemie Ingenieur Technik*, vol. 97, pp. 525–535, 2025, doi: 10.1002/cite.202400140. https://doi.org/10.1002/cite.202400140
-
-### Other sources
-
-- BTU Cottbus-Senftenberg, Chair of Energy Economics (2026). Topics for theses, page dated 12.10.2026. https://www.b-tu.de/energiewirtschaft/lehre/abschlussarbeiten
-- G. Glenk and S. Reichelstein, "Economics of converting renewable power to hydrogen," *Nature Energy*, vol. 4, pp. 216–222, 2019, doi: 10.1038/s41560-019-0326-1. https://doi.org/10.1038/s41560-019-0326-1
-- O. Ruhnau and J. Schiele, "Flexible green hydrogen: The effect of relaxing simultaneity requirements on project design, economics, and power sector emissions," *Energy Policy*, vol. 182, Art. no. 113763, 2023, doi: 10.1016/j.enpol.2023.113763. https://doi.org/10.1016/j.enpol.2023.113763
-- E. Zeyen, I. Riepin, and T. Brown, "Temporal regulation of renewable supply for electrolytic hydrogen," *Environmental Research Letters*, vol. 19, Art. no. 024034, 2024, doi: 10.1088/1748-9326/ad2239. https://doi.org/10.1088/1748-9326/ad2239
-- L. Cammann, A. Perera, V. Alstad, and J. Jäschke, "An Advanced Regulatory Control Structure for the Flexible Operation of Alkaline Water Electrolyzers in the Day-Ahead Electricity Market," *Industrial & Engineering Chemistry Research*, vol. 65, pp. 7635–7649, 2026, doi: 10.1021/acs.iecr.5c04232. https://doi.org/10.1021/acs.iecr.5c04232
-- M.-K. Senk, H. Jorschick, M. Schmid, M. Apitzsch-Delavault, and M. Schmidt, "Projected levelized cost of hydrogen for on-site supply technologies in Germany," *International Journal of Hydrogen Energy*, vol. 256, Art. no. 156089, 2026, doi: 10.1016/j.ijhydene.2026.156089. https://doi.org/10.1016/j.ijhydene.2026.156089
-- Bundesnetzagentur, SMARD.de. Electricity market data 2025, licence CC BY 4.0. Downloaded 27.12.2026. https://www.smard.de
-- PyPSA technology-data. Compilation of techno-economic assumptions, file costs_2030.csv; original sources (mainly the Danish Energy Agency) are named per value. Accessed 27.12.2026. https://github.com/PyPSA/technology-data
-- S. Mehrotra, "On the Implementation of a Primal-Dual Interior Point Method," *SIAM Journal on Optimization*, vol. 2, pp. 575–601, 1992, doi: 10.1137/0802028. https://doi.org/10.1137/0802028
+The [paper](paper/paper.pdf) names the authors, with DOIs, whose data and ideas I use. Thank you for making them available.
 
 ## Limits
 
