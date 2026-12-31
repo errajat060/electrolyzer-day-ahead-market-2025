@@ -4,6 +4,10 @@
 
 **Portfolio and contact:** [Energy modelling projects](https://github.com/errajat060/energy-modelling-projects) · [Website](https://errajat060.github.io/energy-modelling-projects/) · [LinkedIn](https://www.linkedin.com/in/rajat-k-914028201/) · [ResearchGate](https://www.researchgate.net/profile/Rajat-Kumar-88) · [ORCID](https://orcid.org/0009-0009-8115-8099)
 
+<a href="https://errajat060.github.io/energy-modelling-projects/#watch-electrolyzer-day-ahead-market-2025"><img src="https://errajat060.github.io/energy-modelling-projects/scenes/electrolyzer-day-ahead-market-2025.svg" width="560" alt="Moving drawing. Power is cheap. The electrolyzer runs and fills the tank. Power gets expensive. The electrolyzer rests and the tank still delivers. Power is cheap again. Over 2025 this lowers the cost from 6.24 to 5.84 EUR/kg."></a>
+
+**[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-electrolyzer-day-ahead-market-2025)** · [Interactive hub with all 14 projects](https://errajat060.github.io/energy-modelling-projects/hub/)
+
 [![Tests](https://github.com/errajat060/electrolyzer-day-ahead-market-2025/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/electrolyzer-day-ahead-market-2025/actions/workflows/tests.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 [![Animated page](https://img.shields.io/badge/open-animated%20page-d9730d)](https://errajat060.github.io/electrolyzer-day-ahead-market-2025/)
