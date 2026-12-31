@@ -1,5 +1,5 @@
 """Builds docs/index.html: price landscape in 3D (Plotly) and a calculator that solves all 8760 hours in the browser."""
-import json, plotly, plotly.graph_objects as go
+import json, translate, plotly, plotly.graph_objects as go
 from model import *; from page import export
 d = load(); pr = d.price_eur_mwh
 heat = pr.groupby([pr.index.hour, pr.index.day_of_year]).mean().unstack().round(1)
@@ -72,4 +72,4 @@ let now=-1;const mark=()=>{{let k=-1;stops.forEach((q,n)=>{{if(q[1].getBoundingC
 addEventListener('scroll',mark,{{passive:true}});addEventListener('resize',()=>{{now=-2;mark()}});mark();
 const ct=document.getElementById('ct'),s0=document.getElementById('s0');if(ct&&ct.on&&s0)ct.on('plotly_click',v=>{{const q=v.points.find(w=>w.curveNumber===0);if(q){{s0.value=q.pointIndex;s0.dispatchEvent(new Event('input',{{bubbles:true}}))}}}});}})();
 </script></body></html>'''
-(HERE/'docs/index.html').write_text(page, encoding='utf-8'); export(); print('docs/index.html', round(len(page)/1e6, 2), 'MB')
+translate.write(page, 'electrolyzer-day-ahead-market-2025', HERE/'docs'); export(); print('docs/index.html', round(len(page)/1e6, 2), 'MB')

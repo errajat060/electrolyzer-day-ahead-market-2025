@@ -8,6 +8,8 @@
 
 **[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-electrolyzer-day-ahead-market-2025)** · [Interactive hub with all projects and case studies](https://errajat060.github.io/energy-modelling-projects/hub/)
 
+**Read this study on one page:** [English](https://errajat060.github.io/electrolyzer-day-ahead-market-2025/) · [Deutsch](https://errajat060.github.io/electrolyzer-day-ahead-market-2025/de/) · [Italiano](https://errajat060.github.io/electrolyzer-day-ahead-market-2025/it/). The page can also read itself aloud.
+
 **A new small model on this topic:** [How much does a salt cavern save when power prices swing?](https://errajat060.github.io/energy-modelling-projects/hub/#study-cavern) A first estimate with sliders, code and limits.
 
 **Solver check:** on 31 December 2026 I solved `gams/model.gms` again with CPLEX, HiGHS, CBC, SoPlex, CONOPT and IPOPT. The optimum was the same each time. [Check report](https://github.com/errajat060/energy-modelling-projects/blob/main/CHECKS.md)

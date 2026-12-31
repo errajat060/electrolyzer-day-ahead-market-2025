@@ -1,0 +1,302 @@
+{
+ " hours</b> a year, <b>": [
+  " Stunden</b> pro Jahr, <b>",
+  " ore</b> all'anno, <b>"
+ ],
+ "# EUR/MWh": [
+  "=",
+  "="
+ ],
+ "# EUR/kg": [
+  "=",
+  "="
+ ],
+ "# hours": [
+  "# Stunden",
+  "# ore"
+ ],
+ ", M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg.": [
+  ", Masterstudium Power Engineering, BTU Cottbus-Senftenberg.",
+  ", studi magistrali in Power Engineering, BTU Cottbus-Senftenberg."
+ ],
+ "All projects and case studies": [
+  "Alle Projekte und Fallstudien",
+  "Tutti i progetti e casi di studio"
+ ],
+ "An electrolyzer makes hydrogen from electricity. In # the price of electricity changed every hour, so the plant should run when power is cheap. By": [
+  "Ein Elektrolyseur macht aus Strom Wasserstoff. # änderte sich der Strompreis jede Stunde, also sollte die Anlage laufen, wenn Strom billig ist. Von",
+  "Un elettrolizzatore produce idrogeno dall'elettricità. Nel # il prezzo dell'elettricità cambiava ogni ora, quindi l'impianto dovrebbe lavorare quando costa poco. Di"
+ ],
+ "Best point": [
+  "Bester Punkt",
+  "Punto migliore"
+ ],
+ "Best: <b>": [
+  "Am besten: <b>",
+  "Migliore: <b>"
+ ],
+ "Charts": [
+  "Kurven",
+  "Grafici"
+ ],
+ "Code": [
+  "Code",
+  "Codice"
+ ],
+ "Drag to turn it, scroll to zoom. The blue valley is the solar power around noon, and the red ridges are the evenings.": [
+  "Zum Drehen ziehen, zum Vergrößern scrollen. Das blaue Tal ist der Solarstrom um die Mittagszeit, die roten Kämme sind die Abende.",
+  "Trascinate per ruotare, scorrete per ingrandire. La valle blu è l'energia solare di mezzogiorno, le creste rosse sono le sere."
+ ],
+ "EUR per kg H₂": [
+  "EUR pro kg H₂",
+  "EUR per kg H₂"
+ ],
+ "Electricity only": [
+  "Nur Strom",
+  "Solo elettricità"
+ ],
+ "Electrolyzer price": [
+  "Preis des Elektrolyseurs",
+  "Prezzo dell'elettrolizzatore"
+ ],
+ "Excel": [
+  "=",
+  "="
+ ],
+ "Extra charge on power": [
+  "Aufschlag auf den Strom",
+  "Costo extra sull'elettricità"
+ ],
+ "Flexible electrolyzer on the German power market #": [
+  "Flexibler Elektrolyseur am deutschen Strommarkt #",
+  "Elettrolizzatore flessibile sul mercato elettrico tedesco #"
+ ],
+ "Full-load hours per year": [
+  "Volllaststunden pro Jahr",
+  "Ore a pieno carico all'anno"
+ ],
+ "GAMS": [
+  "=",
+  "="
+ ],
+ "Good to know": [
+  "Hinweise",
+  "Note"
+ ],
+ "Here the hydrogen can be sold at any time. Your browser sorts all # hours by price and finds the best number of running hours.": [
+  "Hier kann der Wasserstoff jederzeit verkauft werden. Ihr Browser sortiert alle # Stunden nach Preis und findet die beste Zahl an Betriebsstunden.",
+  "Qui l'idrogeno si può vendere in qualsiasi momento. Il vostro browser ordina tutte le # ore per prezzo e trova il numero migliore di ore di lavoro."
+ ],
+ "Interactive results by Rajat Kumar: hydrogen cost on # hourly power prices.": [
+  "Interaktive Ergebnisse von Rajat Kumar: Wasserstoffkosten mit # stündlichen Strompreisen.",
+  "Risultati interattivi di Rajat Kumar: costo dell'idrogeno con # prezzi orari dell'elettricità."
+ ],
+ "Interest rate": [
+  "Zinssatz",
+  "Tasso di interesse"
+ ],
+ "Jupyter": [
+  "=",
+  "="
+ ],
+ "LaTeX": [
+  "=",
+  "="
+ ],
+ "LinkedIn": [
+  "=",
+  "="
+ ],
+ "MATLAB": [
+  "=",
+  "="
+ ],
+ "Matplotlib": [
+  "=",
+  "="
+ ],
+ "NumPy, SciPy, pandas": [
+  "=",
+  "="
+ ],
+ "ORCID": [
+  "=",
+  "="
+ ],
+ "One question, many programs": [
+  "Eine Frage, viele Programme",
+  "Una domanda, molti programmi"
+ ],
+ "Paper": [
+  "Arbeitspapier (Englisch)",
+  "Articolo (inglese)"
+ ],
+ "Parts of this page": [
+  "Teile dieser Seite",
+  "Parti di questa pagina"
+ ],
+ "Plotly": [
+  "=",
+  "="
+ ],
+ "PowerPoint": [
+  "=",
+  "="
+ ],
+ "Prices": [
+  "Preise",
+  "Prezzi"
+ ],
+ "Prices: Bundesnetzagentur, SMARD.de, CC BY #. Code and text: MIT licence.": [
+  "Preise: Bundesnetzagentur, SMARD.de, CC BY §. Code und Text: MIT-Lizenz.",
+  "Prezzi: Bundesnetzagentur, SMARD.de, CC BY §. Codice e testo: licenza MIT."
+ ],
+ "Programs": [
+  "Programme",
+  "Programmi"
+ ],
+ "Python": [
+  "=",
+  "="
+ ],
+ "Python, MATLAB and GAMS solve the same model and agree to better than # EUR/kg. Each card opens the file.": [
+  "Python, MATLAB und GAMS lösen dasselbe Modell und weichen weniger als # EUR/kg voneinander ab. Jede Karte öffnet die Datei.",
+  "Python, MATLAB e GAMS risolvono lo stesso modello e differiscono di meno di # EUR/kg. Ogni scheda apre il file."
+ ],
+ "Rajat Kumar": [
+  "=",
+  "="
+ ],
+ "ResearchGate": [
+  "=",
+  "="
+ ],
+ "Sources": [
+  "Quellen",
+  "Fonti"
+ ],
+ "Sources and thanks": [
+  "Quellen und Dank",
+  "Fonti e ringraziamenti"
+ ],
+ "The model knows all prices in advance, so a real plant would save less. Grid fees, taxes, start-up time and ageing are not included. This is an independent working paper. It is not peer reviewed and not a publication of the university.": [
+  "Das Modell kennt alle Preise vorher, eine echte Anlage würde also weniger sparen. Netzentgelte, Steuern, Anfahrzeit und Alterung fehlen. Dies ist ein eigenständiges Arbeitspapier. Es ist nicht von Fachleuten begutachtet und keine Veröffentlichung der Universität.",
+  "Il modello conosce tutti i prezzi in anticipo, quindi un impianto reale risparmierebbe meno. Mancano tariffe di rete, tasse, tempo di avviamento e invecchiamento. Questo è un documento di lavoro indipendente. Non ha avuto una revisione tra pari e non è una pubblicazione dell'università."
+ ],
+ "The price landscape of #": [
+  "Die Preislandschaft #",
+  "Il paesaggio dei prezzi del #"
+ ],
+ "Total cost": [
+  "Gesamtkosten",
+  "Costo totale"
+ ],
+ "Try it": [
+  "Testen",
+  "Provate"
+ ],
+ "Try your own plant": [
+  "Probieren Sie Ihre eigene Anlage aus",
+  "Provate il vostro impianto"
+ ],
+ "VS Code": [
+  "=",
+  "="
+ ],
+ "What is a flexible electrolyzer worth on the German power market?": [
+  "Was ist ein flexibler Elektrolyseur am deutschen Strommarkt wert?",
+  "Quanto vale un elettrolizzatore flessibile sul mercato elettrico tedesco?"
+ ],
+ "editable charts": [
+  "bearbeitbare Diagramme",
+  "grafici modificabili"
+ ],
+ "figures and animation": [
+  "Bilder und Animation",
+  "figure e animazione"
+ ],
+ "formulas and charts": [
+  "Formeln und Diagramme",
+  "formule e grafici"
+ ],
+ "full year, no toolbox": [
+  "ganzes Jahr, ohne Toolbox",
+  "anno intero, senza toolbox"
+ ],
+ "guided tour": [
+  "geführte Tour",
+  "visita guidata"
+ ],
+ "hydrogen with the best tank and plant size": [
+  "Wasserstoff mit bester Größe von Tank und Anlage",
+  "idrogeno con serbatoio e impianto della dimensione migliore"
+ ],
+ "hydrogen without a tank": [
+  "Wasserstoff ohne Tank",
+  "idrogeno senza serbatoio"
+ ],
+ "interactive": [
+  "interaktiv",
+  "interattivo"
+ ],
+ "linear program": [
+  "lineares Programm",
+  "programma lineare"
+ ],
+ "main model": [
+  "Hauptmodell",
+  "modello principale"
+ ],
+ "mean power price": [
+  "mittlerer Strompreis",
+  "prezzo medio dell'elettricità"
+ ],
+ "one click": [
+  "ein Klick",
+  "un clic"
+ ],
+ "one graphic from all programs": [
+  "eine Grafik aus allen Programmen",
+  "un grafico da tutti i programmi"
+ ],
+ "own solver": [
+  "eigener Löser",
+  "solver proprio"
+ ],
+ "price dashboard": [
+  "Preisübersicht",
+  "quadro dei prezzi"
+ ],
+ "runs every program": [
+  "startet jedes Programm",
+  "avvia ogni programma"
+ ],
+ "runs online": [
+  "läuft online",
+  "funziona online"
+ ],
+ "seven slides": [
+  "sieben Folien",
+  "sette diapositive"
+ ],
+ "size and operation": [
+  "Größe und Betrieb",
+  "dimensione ed esercizio"
+ ],
+ "the paper": [
+  "das Arbeitspapier",
+  "l'articolo"
+ ],
+ "this page": [
+  "diese Seite",
+  "questa pagina"
+ ],
+ "two columns": [
+  "zwei Spalten",
+  "due colonne"
+ ],
+ "with a price below zero": [
+  "mit einem Preis unter null",
+  "con un prezzo sotto zero"
+ ]
+}
