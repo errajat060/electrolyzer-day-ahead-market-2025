@@ -6,7 +6,9 @@
 
 <a href="https://errajat060.github.io/energy-modelling-projects/#watch-electrolyzer-day-ahead-market-2025"><img src="https://errajat060.github.io/energy-modelling-projects/scenes/electrolyzer-day-ahead-market-2025.svg" width="560" alt="Moving drawing. Power is cheap. The electrolyzer runs and fills the tank. Power gets expensive. The electrolyzer rests and the tank still delivers. Power is cheap again. Over 2025 this lowers the cost from 6.24 to 5.84 EUR/kg."></a>
 
-**[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-electrolyzer-day-ahead-market-2025)** · [Interactive hub with all 14 projects](https://errajat060.github.io/energy-modelling-projects/hub/)
+**[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-electrolyzer-day-ahead-market-2025)** · [Interactive hub with all projects and case studies](https://errajat060.github.io/energy-modelling-projects/hub/)
+
+**Solver check:** on 31 December 2026 I solved `gams/model.gms` again with CPLEX, HiGHS, CBC, SoPlex, CONOPT and IPOPT. The optimum was the same each time. [Check report](https://github.com/errajat060/energy-modelling-projects/blob/main/CHECKS.md)
 
 [![Tests](https://github.com/errajat060/electrolyzer-day-ahead-market-2025/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/electrolyzer-day-ahead-market-2025/actions/workflows/tests.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
