@@ -1,125 +1,156 @@
 {
  " hours</b> a year, <b>": [
   " Stunden</b> pro Jahr, <b>",
-  " ore</b> all'anno, <b>"
+  " ore</b> all'anno, <b>",
+  " ਘੰਟੇ</b>, <b>"
  ],
  "# EUR/MWh": [
+  "=",
   "=",
   "="
  ],
  "# EUR/kg": [
   "=",
+  "=",
   "="
  ],
  "# hours": [
   "# Stunden",
-  "# ore"
+  "# ore",
+  "# ਘੰਟੇ"
  ],
  ", M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg.": [
   ", Masterstudium Power Engineering, BTU Cottbus-Senftenberg.",
-  ", studi magistrali in Power Engineering, BTU Cottbus-Senftenberg."
+  ", studi magistrali in Power Engineering, BTU Cottbus-Senftenberg.",
+  ", ਪਾਵਰ ਇੰਜੀਨੀਅਰਿੰਗ ’ਚ ਮਾਸਟਰ ਦੀ ਪੜ੍ਹਾਈ, BTU Cottbus-Senftenberg।"
  ],
  "All projects and case studies": [
   "Alle Projekte und Fallstudien",
-  "Tutti i progetti e casi di studio"
+  "Tutti i progetti e casi di studio",
+  "ਸਾਰੇ ਪ੍ਰੋਜੈਕਟ ਪੰਜਾਬੀ ’ਚ"
  ],
  "An electrolyzer makes hydrogen from electricity. In # the price of electricity changed every hour, so the plant should run when power is cheap. By": [
   "Ein Elektrolyseur macht aus Strom Wasserstoff. # änderte sich der Strompreis jede Stunde, also sollte die Anlage laufen, wenn Strom billig ist. Von",
-  "Un elettrolizzatore produce idrogeno dall'elettricità. Nel # il prezzo dell'elettricità cambiava ogni ora, quindi l'impianto dovrebbe lavorare quando costa poco. Di"
+  "Un elettrolizzatore produce idrogeno dall'elettricità. Nel # il prezzo dell'elettricità cambiava ogni ora, quindi l'impianto dovrebbe lavorare quando costa poco. Di",
+  "ਹਾਈਡ੍ਰੋਜਨ ਮਸ਼ੀਨ ਬਿਜਲੀ ਨਾਲ ਹਾਈਡ੍ਰੋਜਨ ਬਣਾਉਂਦੀ ਆ। ਜਰਮਨੀ ’ਚ # ’ਚ ਬਿਜਲੀ ਦਾ ਭਾਅ ਹਰ ਘੰਟੇ ਬਦਲਦਾ ਸੀ। ਇਸ ਲਈ ਮਸ਼ੀਨ ਸਸਤੀ ਬਿਜਲੀ ਵੇਲੇ ਚਲਾਉਣੀ ਚਾਹੀਦੀ ਆ। ਲੇਖਕ:"
  ],
  "Best point": [
   "Bester Punkt",
-  "Punto migliore"
+  "Punto migliore",
+  "ਸਭ ਤੋਂ ਵਧੀਆ"
  ],
  "Best: <b>": [
   "Am besten: <b>",
-  "Migliore: <b>"
+  "Migliore: <b>",
+  "ਸਭ ਤੋਂ ਵਧੀਆ: ਸਾਲ ’ਚ <b>"
  ],
  "Charts": [
   "Kurven",
-  "Grafici"
+  "Grafici",
+  "ਤਸਵੀਰਾਂ"
  ],
  "Code": [
   "Code",
-  "Codice"
+  "Codice",
+  "ਕੋਡ"
  ],
  "Drag to turn it, scroll to zoom. The blue valley is the solar power around noon, and the red ridges are the evenings.": [
   "Zum Drehen ziehen, zum Vergrößern scrollen. Das blaue Tal ist der Solarstrom um die Mittagszeit, die roten Kämme sind die Abende.",
-  "Trascinate per ruotare, scorrete per ingrandire. La valle blu è l'energia solare di mezzogiorno, le creste rosse sono le sere."
+  "Trascinate per ruotare, scorrete per ingrandire. La valle blu è l'energia solare di mezzogiorno, le creste rosse sono le sere.",
+  "ਘੁਮਾਉਣ ਲਈ ਉਂਗਲ ਨਾਲ ਖਿੱਚੋ। ਨੀਲੀ ਘਾਟੀ ਦੁਪਹਿਰ ਦੀ ਸੂਰਜੀ ਬਿਜਲੀ ਆ, ਜਦੋਂ ਭਾਅ ਡਿੱਗਦਾ ਆ। ਲਾਲ ਚੋਟੀਆਂ ਸ਼ਾਮ ਦੀਆਂ ਨੇ, ਜਦੋਂ ਬਿਜਲੀ ਮਹਿੰਗੀ ਹੁੰਦੀ ਆ।"
  ],
  "EUR per kg H₂": [
   "EUR pro kg H₂",
-  "EUR per kg H₂"
+  "EUR per kg H₂",
+  "ਇੱਕ ਕਿਲੋ ਹਾਈਡ੍ਰੋਜਨ, ਯੂਰੋ"
  ],
  "Electricity only": [
   "Nur Strom",
-  "Solo elettricità"
+  "Solo elettricità",
+  "ਸਿਰਫ਼ ਬਿਜਲੀ"
  ],
  "Electrolyzer price": [
   "Preis des Elektrolyseurs",
-  "Prezzo dell'elettrolizzatore"
+  "Prezzo dell'elettrolizzatore",
+  "ਹਾਈਡ੍ਰੋਜਨ ਮਸ਼ੀਨ ਦੀ ਕੀਮਤ"
  ],
  "Excel": [
+  "=",
   "=",
   "="
  ],
  "Extra charge on power": [
   "Aufschlag auf den Strom",
-  "Costo extra sull'elettricità"
+  "Costo extra sull'elettricità",
+  "ਬਿਜਲੀ ’ਤੇ ਵਾਧੂ ਖ਼ਰਚਾ"
  ],
  "Flexible electrolyzer on the German power market #": [
   "Flexibler Elektrolyseur am deutschen Strommarkt #",
-  "Elettrolizzatore flessibile sul mercato elettrico tedesco #"
+  "Elettrolizzatore flessibile sul mercato elettrico tedesco #",
+  "ਬਿਜਲੀ ਦਾ ਭਾਅ ਤੇ ਹਾਈਡ੍ਰੋਜਨ, ਜਰਮਨੀ #"
  ],
  "Full-load hours per year": [
   "Volllaststunden pro Jahr",
-  "Ore a pieno carico all'anno"
+  "Ore a pieno carico all'anno",
+  "ਸਾਲ ’ਚ ਪੂਰੇ ਜ਼ੋਰ ਦੇ ਘੰਟੇ"
  ],
  "GAMS": [
+  "=",
   "=",
   "="
  ],
  "Good to know": [
   "Hinweise",
-  "Note"
+  "Note",
+  "ਯਾਦ ਰੱਖੋ"
  ],
  "Here the hydrogen can be sold at any time. Your browser sorts all # hours by price and finds the best number of running hours.": [
   "Hier kann der Wasserstoff jederzeit verkauft werden. Ihr Browser sortiert alle # Stunden nach Preis und findet die beste Zahl an Betriebsstunden.",
-  "Qui l'idrogeno si può vendere in qualsiasi momento. Il vostro browser ordina tutte le # ore per prezzo e trova il numero migliore di ore di lavoro."
+  "Qui l'idrogeno si può vendere in qualsiasi momento. Il vostro browser ordina tutte le # ore per prezzo e trova il numero migliore di ore di lavoro.",
+  "ਇੱਥੇ ਹਾਈਡ੍ਰੋਜਨ ਕਿਸੇ ਵੀ ਵੇਲੇ ਵਿਕ ਸਕਦੀ ਆ। ਫ਼ੋਨ ਸਾਰੇ # ਘੰਟਿਆਂ ਨੂੰ ਭਾਅ ਮੁਤਾਬਕ ਲਾਉਂਦਾ ਆ ਤੇ ਦੱਸਦਾ ਆ ਕਿ ਮਸ਼ੀਨ ਕਿੰਨੇ ਘੰਟੇ ਚਲਾਉਣੀ ਸਭ ਤੋਂ ਸਸਤੀ ਆ।"
  ],
  "Interactive results by Rajat Kumar: hydrogen cost on # hourly power prices.": [
   "Interaktive Ergebnisse von Rajat Kumar: Wasserstoffkosten mit # stündlichen Strompreisen.",
-  "Risultati interattivi di Rajat Kumar: costo dell'idrogeno con # prezzi orari dell'elettricità."
+  "Risultati interattivi di Rajat Kumar: costo dell'idrogeno con # prezzi orari dell'elettricità.",
+  "ਰਜੱਤ ਕੁਮਾਰ ਦਾ ਪ੍ਰੋਜੈਕਟ: ਬਿਜਲੀ ਦੇ # ਘੰਟਿਆਂ ਦੇ ਭਾਅ ਨਾਲ ਹਾਈਡ੍ਰੋਜਨ ਦਾ ਖ਼ਰਚਾ।"
  ],
  "Interest rate": [
   "Zinssatz",
-  "Tasso di interesse"
+  "Tasso di interesse",
+  "ਵਿਆਜ ਦਰ"
  ],
  "Jupyter": [
+  "=",
   "=",
   "="
  ],
  "LaTeX": [
   "=",
+  "=",
   "="
  ],
  "LinkedIn": [
+  "=",
   "=",
   "="
  ],
  "MATLAB": [
   "=",
+  "=",
   "="
  ],
  "Matplotlib": [
+  "=",
   "=",
   "="
  ],
  "NumPy, SciPy, pandas": [
   "=",
+  "=",
   "="
  ],
  "ORCID": [
+  "=",
   "=",
   "="
  ],
@@ -129,33 +160,41 @@
  ],
  "Paper": [
   "Arbeitspapier (Englisch)",
-  "Articolo (inglese)"
+  "Articolo (inglese)",
+  "ਪੇਪਰ"
  ],
  "Parts of this page": [
   "Teile dieser Seite",
-  "Parti di questa pagina"
+  "Parti di questa pagina",
+  "ਇਸ ਸਫ਼ੇ ਦੇ ਹਿੱਸੇ"
  ],
  "Plotly": [
+  "=",
   "=",
   "="
  ],
  "PowerPoint": [
   "=",
+  "=",
   "="
  ],
  "Prices": [
   "Preise",
-  "Prezzi"
+  "Prezzi",
+  "ਭਾਅ"
  ],
  "Prices: Bundesnetzagentur, SMARD.de, CC BY #. Code and text: MIT licence.": [
   "Preise: Bundesnetzagentur, SMARD.de, CC BY §. Code und Text: MIT-Lizenz.",
-  "Prezzi: Bundesnetzagentur, SMARD.de, CC BY §. Codice e testo: licenza MIT."
+  "Prezzi: Bundesnetzagentur, SMARD.de, CC BY §. Codice e testo: licenza MIT.",
+  "ਬਿਜਲੀ ਦੇ ਭਾਅ: Bundesnetzagentur, SMARD.de, CC BY §। ਕੋਡ ਤੇ ਲਿਖਤ: MIT ਲਾਇਸੈਂਸ।"
  ],
  "Programs": [
   "Programme",
-  "Programmi"
+  "Programmi",
+  "ਪ੍ਰੋਗਰਾਮ"
  ],
  "Python": [
+  "=",
   "=",
   "="
  ],
@@ -165,47 +204,58 @@
  ],
  "Rajat Kumar": [
   "=",
-  "="
+  "=",
+  "ਰਜੱਤ ਕੁਮਾਰ"
  ],
  "ResearchGate": [
+  "=",
   "=",
   "="
  ],
  "Sources": [
   "Quellen",
-  "Fonti"
+  "Fonti",
+  "ਸਰੋਤ"
  ],
  "Sources and thanks": [
   "Quellen und Dank",
-  "Fonti e ringraziamenti"
+  "Fonti e ringraziamenti",
+  "ਸਰੋਤ ਤੇ ਧੰਨਵਾਦ"
  ],
  "The model knows all prices in advance, so a real plant would save less. Grid fees, taxes, start-up time and ageing are not included. This is an independent working paper. It is not peer reviewed and not a publication of the university.": [
   "Das Modell kennt alle Preise vorher, eine echte Anlage würde also weniger sparen. Netzentgelte, Steuern, Anfahrzeit und Alterung fehlen. Dies ist ein eigenständiges Arbeitspapier. Es ist nicht von Fachleuten begutachtet und keine Veröffentlichung der Universität.",
-  "Il modello conosce tutti i prezzi in anticipo, quindi un impianto reale risparmierebbe meno. Mancano tariffe di rete, tasse, tempo di avviamento e invecchiamento. Questo è un documento di lavoro indipendente. Non ha avuto una revisione tra pari e non è una pubblicazione dell'università."
+  "Il modello conosce tutti i prezzi in anticipo, quindi un impianto reale risparmierebbe meno. Mancano tariffe di rete, tasse, tempo di avviamento e invecchiamento. Questo è un documento di lavoro indipendente. Non ha avuto una revisione tra pari e non è una pubblicazione dell'università.",
+  "ਕੰਪਿਊਟਰ ਨੂੰ ਸਾਰੇ ਭਾਅ ਪਹਿਲਾਂ ਹੀ ਪਤਾ ਨੇ, ਇਸ ਲਈ ਅਸਲੀ ਕਾਰਖ਼ਾਨਾ ਇਸ ਤੋਂ ਘੱਟ ਬਚਾਵੇਗਾ। ਬਿਜਲੀ ਦੀਆਂ ਤਾਰਾਂ ਦੀ ਫ਼ੀਸ, ਟੈਕਸ, ਮਸ਼ੀਨ ਚਾਲੂ ਕਰਨ ਦਾ ਸਮਾਂ ਤੇ ਪੁਰਾਣੀ ਹੋਣਾ ਗਿਣੇ ਨਹੀਂ ਗਏ। ਇਹ ਮੇਰਾ ਆਪਣਾ ਕੰਮ ਆ। ਕਿਸੇ ਮਾਹਿਰ ਨੇ ਇਸ ਦੀ ਪਰਖ ਨਹੀਂ ਕੀਤੀ, ਤੇ ਇਹ ਯੂਨੀਵਰਸਿਟੀ ਦਾ ਪ੍ਰਕਾਸ਼ਨ ਨਹੀਂ ਆ।"
  ],
  "The price landscape of #": [
   "Die Preislandschaft #",
-  "Il paesaggio dei prezzi del #"
+  "Il paesaggio dei prezzi del #",
+  "# ’ਚ ਬਿਜਲੀ ਦੇ ਭਾਅ ਦਾ ਪਹਾੜ"
  ],
  "Total cost": [
   "Gesamtkosten",
-  "Costo totale"
+  "Costo totale",
+  "ਕੁੱਲ ਖ਼ਰਚਾ"
  ],
  "Try it": [
   "Testen",
-  "Provate"
+  "Provate",
+  "ਅਜ਼ਮਾਓ"
  ],
  "Try your own plant": [
   "Probieren Sie Ihre eigene Anlage aus",
-  "Provate il vostro impianto"
+  "Provate il vostro impianto",
+  "ਆਪਣਾ ਕਾਰਖ਼ਾਨਾ ਅਜ਼ਮਾਓ"
  ],
  "VS Code": [
+  "=",
   "=",
   "="
  ],
  "What is a flexible electrolyzer worth on the German power market?": [
   "Was ist ein flexibler Elektrolyseur am deutschen Strommarkt wert?",
-  "Quanto vale un elettrolizzatore flessibile sul mercato elettrico tedesco?"
+  "Quanto vale un elettrolizzatore flessibile sul mercato elettrico tedesco?",
+  "ਕੀ ਸਸਤੀ ਬਿਜਲੀ ਵੇਲੇ ਹਾਈਡ੍ਰੋਜਨ ਬਣਾਉਣ ਨਾਲ ਪੈਸੇ ਬਚਦੇ ਨੇ?"
  ],
  "editable charts": [
   "bearbeitbare Diagramme",
@@ -229,11 +279,13 @@
  ],
  "hydrogen with the best tank and plant size": [
   "Wasserstoff mit bester Größe von Tank und Anlage",
-  "idrogeno con serbatoio e impianto della dimensione migliore"
+  "idrogeno con serbatoio e impianto della dimensione migliore",
+  "ਇੱਕ ਕਿਲੋ ਹਾਈਡ੍ਰੋਜਨ, ਵਧੀਆ ਟੈਂਕੀ ਨਾਲ"
  ],
  "hydrogen without a tank": [
   "Wasserstoff ohne Tank",
-  "idrogeno senza serbatoio"
+  "idrogeno senza serbatoio",
+  "ਇੱਕ ਕਿਲੋ ਹਾਈਡ੍ਰੋਜਨ, ਬਿਨਾਂ ਟੈਂਕੀ"
  ],
  "interactive": [
   "interaktiv",
@@ -249,7 +301,8 @@
  ],
  "mean power price": [
   "mittlerer Strompreis",
-  "prezzo medio dell'elettricità"
+  "prezzo medio dell'elettricità",
+  "ਬਿਜਲੀ ਦਾ ਔਸਤ ਭਾਅ"
  ],
  "one click": [
   "ein Klick",
@@ -297,6 +350,7 @@
  ],
  "with a price below zero": [
   "mit einem Preis unter null",
-  "con un prezzo sotto zero"
+  "con un prezzo sotto zero",
+  "ਜਦੋਂ ਭਾਅ ਸਿਫ਼ਰ ਤੋਂ ਵੀ ਹੇਠਾਂ ਸੀ"
  ]
 }
