@@ -148,6 +148,14 @@ See the section *Limitations* in the paper.
 - [Which metal hydride pair compresses hydrogen best with low-grade heat?](https://github.com/errajat060/metal-hydride-compressor-screening)
 - [Pipeline or on-site electrolysis? Hydrogen for a 100 MW consumer in south-west Germany](https://github.com/errajat060/hydrogen-pipeline-vs-onsite-germany)
 
+<!-- related -->
+## Related projects
+
+- [How does a PEM electrolyzer behave, from the cell to the plant?](https://github.com/errajat060/pem-electrolyzer-model)
+- [Which power plants are built when CO2 gets a price?](https://github.com/errajat060/co2-price-investment-gams)
+- [All my projects](https://github.com/errajat060/energy-modelling-projects)
+<!-- /related -->
+
 ## Questions and thanks
 
 - **A question or a mistake?** [Open an issue](https://github.com/errajat060/electrolyzer-day-ahead-market-2025/issues/new) or [write to me from my website](https://errajat060.github.io/energy-modelling-projects/#write).
