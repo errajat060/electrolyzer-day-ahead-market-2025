@@ -151,6 +151,10 @@ See the section *Limitations* in the paper.
 <!-- related -->
 ## Related projects
 
+- [Where should electrolyzers stand if a power line is full?](https://github.com/errajat060/electrolyzers-power-grid-congestion)
+- [Wait for the hydrogen pipeline or build an own electrolyzer?](https://github.com/errajat060/hydrogen-pipeline-waiting-cost)
+- [What does a reserve for the grid cost an electrolyzer?](https://github.com/errajat060/electrolyzer-grid-reserve-cost)
+- [What does a hydrogen cavern save, and when is a large one needed?](https://github.com/errajat060/hydrogen-cavern-storage-value)
 - [How does a PEM electrolyzer behave, from the cell to the plant?](https://github.com/errajat060/pem-electrolyzer-model)
 - [Which power plants are built when CO2 gets a price?](https://github.com/errajat060/co2-price-investment-gams)
 - [All my projects](https://github.com/errajat060/energy-modelling-projects)
