@@ -151,6 +151,7 @@ See the section *Limitations* in the paper.
 <!-- related -->
 ## Related projects
 
+- [How much cheap power can an electrolyzer use next to a slow gas reformer?](https://github.com/errajat060/electrolyzer-beside-gas-reformer)
 - [Does a larger electrolyzer pay off, and what is its oxygen worth?](https://github.com/errajat060/electrolyzer-size-and-oxygen)
 - [Where should electrolyzers stand if a power line is full?](https://github.com/errajat060/electrolyzers-power-grid-congestion)
 - [Wait for the hydrogen pipeline or build an own electrolyzer?](https://github.com/errajat060/hydrogen-pipeline-waiting-cost)
